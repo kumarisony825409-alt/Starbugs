@@ -1,0 +1,12 @@
+@import "tailwindcss";
+.footer-line {
+    border: none;
+    height: 2px;
+    background-color: #ddd;
+    box-shadow: 0 -3px 3px rgba(0, 0, 255, 0.15);
+}
+.base-line{
+    height: 2px;
+    background-color: #ddd;
+    color: #ddd;
+}
