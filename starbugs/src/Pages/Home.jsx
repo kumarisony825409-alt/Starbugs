@@ -18,9 +18,9 @@ function App() {
       <Hero/>
       <HolidayCard />
       <WinterSpecial />
-      <ShopNow />
       <GiftSection />
       < Christmas />
+      <ShopNow />
     </>
   )
 }
